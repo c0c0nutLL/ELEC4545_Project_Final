@@ -1,0 +1,87 @@
+﻿{
+  "broker": "富途牛牛 / 富途证券香港",
+  "market": "港股",
+  "checked_date": "2026-05-02",
+  "source": "https://www.futuhk.com/support/topic2_335",
+  "currency": "HKD",
+  "stock_etf_warrant_cbbc": {
+    "commission": {
+      "rate": 0.0003,
+      "min": 3,
+      "unit": "order",
+      "payer": "富途证券",
+      "description": "交易金额 * 0.03%，每笔订单最低 3 港元"
+    },
+    "platform_fee_fixed": {
+      "amount": 15,
+      "unit": "order",
+      "payer": "富途证券"
+    },
+    "platform_fee_tiered": [
+      {"from_order": 1, "to_order": 5, "amount": 30},
+      {"from_order": 6, "to_order": 20, "amount": 15},
+      {"from_order": 21, "to_order": 50, "amount": 10},
+      {"from_order": 51, "to_order": 100, "amount": 9},
+      {"from_order": 101, "to_order": 500, "amount": 8},
+      {"from_order": 501, "to_order": 1000, "amount": 7},
+      {"from_order": 1001, "to_order": 2000, "amount": 6},
+      {"from_order": 2001, "to_order": 3000, "amount": 5},
+      {"from_order": 3001, "to_order": 4000, "amount": 4},
+      {"from_order": 4001, "to_order": 5000, "amount": 3},
+      {"from_order": 5001, "to_order": 6000, "amount": 2},
+      {"from_order": 6001, "to_order": null, "amount": 1}
+    ],
+    "settlement_fee": {
+      "rate": 0.000042,
+      "payer": "香港结算所",
+      "description": "成交金额 * 0.0042%"
+    },
+    "stamp_duty": {
+      "rate": 0.001,
+      "rounding": "ceil_to_whole_hkd",
+      "payer": "香港政府",
+      "stock_only": true,
+      "description": "成交金额 * 0.1%，不足 1 港元作 1 港元计；ETF、窝轮、牛熊证通常不收取"
+    },
+    "trading_fee": {
+      "rate": 0.0000565,
+      "min": 0.01,
+      "payer": "香港交易所"
+    },
+    "sfc_transaction_levy": {
+      "rate": 0.000027,
+      "min": 0.01,
+      "payer": "香港证监会"
+    },
+    "afrc_transaction_levy": {
+      "rate": 0.0000015,
+      "payer": "香港财务汇报局"
+    },
+    "trading_system_fee": {
+      "amount": 0,
+      "effective_note": "自 2023-01-01 起取消"
+    }
+  },
+  "options": {
+    "commission": {
+      "rate": 0.002,
+      "min": 3,
+      "unit": "order",
+      "payer": "富途证券",
+      "description": "交易金额 * 0.2%，每笔订单最低 3 港元"
+    },
+    "platform_fee": {
+      "amount": 15,
+      "unit": "order",
+      "payer": "富途证券"
+    },
+    "trading_system_fee": {
+      "category_1": 3,
+      "category_2": 1,
+      "category_3": 0.5,
+      "unit": "contract",
+      "payer": "香港交易所",
+      "waived_when_contract_price_hkd": 0.01
+    }
+  }
+}

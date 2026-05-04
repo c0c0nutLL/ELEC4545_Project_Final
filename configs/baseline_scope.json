@@ -1,0 +1,87 @@
+{
+  "phase_status": "phase_4_in_progress",
+  "project_name": "ELEC4545 Group Project",
+  "asset_universe": {
+    "structure": "watchlist_with_primary_baseline",
+    "primary_symbol": "2800.HK",
+    "symbols": [
+      {
+        "symbol": "2800.HK",
+        "name": "Tracker Fund of Hong Kong",
+        "market": "Hong Kong",
+        "role": "primary_baseline"
+      },
+      {
+        "symbol": "0700.HK",
+        "name": "Tencent Holdings",
+        "market": "Hong Kong",
+        "role": "watchlist"
+      },
+      {
+        "symbol": "3690.HK",
+        "name": "Meituan",
+        "market": "Hong Kong",
+        "role": "watchlist"
+      },
+      {
+        "symbol": "9988.HK",
+        "name": "Alibaba Group Holding",
+        "market": "Hong Kong",
+        "role": "watchlist"
+      },
+      {
+        "symbol": "TSLA",
+        "name": "Tesla",
+        "market": "United States",
+        "role": "watchlist"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA",
+        "market": "United States",
+        "role": "watchlist"
+      },
+      {
+        "symbol": "AAPL",
+        "name": "Apple",
+        "market": "United States",
+        "role": "watchlist"
+      }
+    ]
+  },
+  "forecast_target": {
+    "type": "next_day_log_return",
+    "horizon_days": 1,
+    "price_field_priority": [
+      "Adj Close",
+      "Close"
+    ]
+  },
+  "strategy_interpretation": {
+    "signal_rule": "long_if_predicted_return_gt_0_else_cash",
+    "forecast_benchmark": "naive_no_change",
+    "trading_benchmark": "buy_and_hold"
+  },
+  "data_contract": {
+    "raw_dir": "data/raw",
+    "processed_dir": "data/processed",
+    "raw_file_suffix": "_daily.csv",
+    "required_columns": [
+      "Date",
+      "Open",
+      "High",
+      "Low",
+      "Close",
+      "Adj Close",
+      "Volume"
+    ]
+  },
+  "planned_outputs": {
+    "diagnostics_dir": "reports/figures",
+    "forecast_metrics_path": "reports/forecast_metrics.md",
+    "backtest_results_path": "reports/backtest_results.md",
+    "phase4_review_path": "reports/phase4_review.md",
+    "multi_asset_factor_report_path": "reports/multi_asset_factor_portfolio.md",
+    "demo_assets_dir": "demo/assets"
+  }
+}

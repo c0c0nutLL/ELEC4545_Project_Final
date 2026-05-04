@@ -1,0 +1,112 @@
+﻿{
+  "broker": "富途牛牛 / 富途证券香港",
+  "market": "美股",
+  "checked_date": "2026-05-02",
+  "source": "https://www.futuhk.com/support/topic2_283",
+  "currency": "USD",
+  "stock_etf": {
+    "commission": {
+      "amount_per_share": 0.0049,
+      "min": 0.99,
+      "max_rate_of_trade_value": 0.005,
+      "min_overrides_max": true,
+      "payer": "富途证券"
+    },
+    "platform_fee_fixed": {
+      "amount_per_share": 0.005,
+      "min": 1,
+      "max_rate_of_trade_value": 0.005,
+      "min_overrides_max": true,
+      "payer": "富途证券"
+    },
+    "platform_fee_tiered": [
+      {"from_shares": 1, "to_shares": 500, "amount_per_share": 0.01},
+      {"from_shares": 501, "to_shares": 1000, "amount_per_share": 0.008},
+      {"from_shares": 1001, "to_shares": 5000, "amount_per_share": 0.007},
+      {"from_shares": 5001, "to_shares": 10000, "amount_per_share": 0.006},
+      {"from_shares": 10001, "to_shares": 50000, "amount_per_share": 0.0055},
+      {"from_shares": 50001, "to_shares": 200000, "amount_per_share": 0.005},
+      {"from_shares": 200001, "to_shares": 500000, "amount_per_share": 0.0045},
+      {"from_shares": 500001, "to_shares": 1000000, "amount_per_share": 0.004},
+      {"from_shares": 1000001, "to_shares": 5000000, "amount_per_share": 0.0035},
+      {"from_shares": 5000001, "to_shares": null, "amount_per_share": 0.003}
+    ],
+    "settlement_fee": {
+      "amount_per_share": 0.003,
+      "payer": "美国结算机构等"
+    },
+    "sec_fee": {
+      "rate": 0.0000206,
+      "min": 0.01,
+      "sell_only": true,
+      "payer": "美国证监会"
+    },
+    "trading_activity_fee": {
+      "amount_per_share": 0.000195,
+      "min": 0.01,
+      "max": 9.79,
+      "sell_only": true,
+      "payer": "美国金融业管理局"
+    },
+    "cat_fee": {
+      "nms_amount_per_share": 0,
+      "otc_amount_per_share": 0,
+      "payer": "美国金融业管理局"
+    }
+  },
+  "options": {
+    "commission": {
+      "amount_per_contract_when_premium_gt_0_1": 0.65,
+      "amount_per_contract_when_premium_lte_0_1": 0.15,
+      "min": 1.99,
+      "payer": "富途证券"
+    },
+    "platform_fee_fixed": {
+      "amount_per_contract": 0.3,
+      "payer": "富途证券"
+    },
+    "platform_fee_tiered": [
+      {"from_contracts": 1, "to_contracts": 50, "amount_per_contract": 0.6},
+      {"from_contracts": 51, "to_contracts": 100, "amount_per_contract": 0.5},
+      {"from_contracts": 101, "to_contracts": 500, "amount_per_contract": 0.4},
+      {"from_contracts": 501, "to_contracts": 1000, "amount_per_contract": 0.35},
+      {"from_contracts": 1001, "to_contracts": 5000, "amount_per_contract": 0.3},
+      {"from_contracts": 5001, "to_contracts": 10000, "amount_per_contract": 0.25},
+      {"from_contracts": 10001, "to_contracts": 20000, "amount_per_contract": 0.2},
+      {"from_contracts": 20001, "to_contracts": 30000, "amount_per_contract": 0.15},
+      {"from_contracts": 30001, "to_contracts": 50000, "amount_per_contract": 0.1},
+      {"from_contracts": 50001, "to_contracts": null, "amount_per_contract": 0.05}
+    ],
+    "sec_fee": {
+      "rate": 0.0000206,
+      "min": 0.01,
+      "sell_only": true,
+      "payer": "美国证监会"
+    },
+    "trading_activity_fee": {
+      "stock_option_amount_per_contract": 0.00329,
+      "index_option_amount_per_contract": 0,
+      "min_for_stock_option": 0.01,
+      "sell_only": true,
+      "payer": "美国金融业监管局"
+    },
+    "orf": {
+      "amount_per_contract": 0.013,
+      "payer": "美国清结算机构等",
+      "effective_note": "自美东时间 2025-11-01 起修改"
+    },
+    "clearing_fee": {
+      "amount_per_contract": 0.02,
+      "max": 55,
+      "payer": "OCC"
+    },
+    "settlement_fee": {
+      "amount_per_contract": 0.18,
+      "payer": "美国清结算机构等"
+    },
+    "cat_fee": {
+      "amount_per_contract": 0,
+      "payer": "美国金融业管理局"
+    }
+  }
+}
